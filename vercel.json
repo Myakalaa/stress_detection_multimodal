@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "stress_detection_using_multimodal/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "stress_detection_using_multimodal/wsgi.py"
+    }
+  ]
+}
